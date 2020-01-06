@@ -1,4 +1,4 @@
-- The following OPLL patches have been guessed by ear to the point where rapidly toggling between the custom sound and each individual rom sound made no difference (glitches/clicks) 
+- The following OPLL patches have been guessed by ear to the point where rapidly toggling between the custom sound and each individual ROM sound made no difference (glitches/clicks) 
 
 - Those were previously published in this video https://www.youtube.com/watch?v=bzIeyZrIMkM
 
