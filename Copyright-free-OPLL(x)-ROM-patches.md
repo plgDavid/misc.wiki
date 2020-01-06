@@ -8,7 +8,7 @@ CC BY-SA
 
 # OPLL (YM2413)
 ```
-//April 2015 davidv, tweaked May 19-21th 2015 Hubert
+//April 2015 David Viens, tweaked May 19-21th 2015 Hubert Lamontagne
 0x71, 0x61, 0x1E, 0x17, 0xEF, 0x7F, 0x00, 0x17, //Violin	
 0x13, 0x41, 0x1A, 0x0D, 0xF8, 0xF7, 0x23, 0x13, //Guitar
 0x13, 0x01, 0x99, 0x00, 0xF2, 0xC4, 0x11, 0x23, //Piano
@@ -28,7 +28,7 @@ CC BY-SA
 
 # OPLL-X (YM2423)
 ```
-// May 4-6 2016 Hubert
+// May 4-6 2016 Hubert Lamontagne
 // Doesn't seem to have any diff between opllx-x and opllx-y
 // Drums seem identical to regular opll
 0x61, 0x61, 0x1B, 0x07, 0x94, 0x5F, 0x10, 0x06, //1	Strings	Saw wave with vibrato Violin
