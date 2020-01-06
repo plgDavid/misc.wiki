@@ -1,6 +1,8 @@
-- The following OPLL patches have been guessed by ear to the point where rapidly toggling between setting the custom sound and each individual rom sound made no difference (glitches/clicks) 
+- The following OPLL patches have been guessed by ear to the point where rapidly toggling between the custom sound and each individual rom sound made no difference (glitches/clicks) 
 
 It is NOT exact, but at least its copyright safe.
+License: Attribution-ShareAlike
+CC BY-SA
 
 # OPLL (YM2413)
 //April 2015 davidv, tweaked May 19-21th 2015 Hubert
